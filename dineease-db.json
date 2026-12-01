@@ -1,0 +1,2915 @@
+{
+  "schemaVersion": 3,
+  "profiles": [
+    {
+      "id": "prof-cust-01",
+      "email": "ananya@dineease.demo",
+      "fullName": "Ananya Sharma",
+      "phone": "+91 98450 23190",
+      "role": "customer",
+      "dietaryPreference": "all",
+      "emailVerified": true,
+      "avatarColor": "#987354",
+      "favoriteItemIds": [
+        "item-butter-chicken",
+        "item-alfredo-pasta",
+        "item-tiramisu"
+      ],
+      "createdAt": "2026-10-16T12:57:28.392Z",
+      "passwordHash": "d8e1f24536a4abda4f9f1fbcd33c3887:abead1293c7ca60c610827319048b9cb66d4a9211427aed258438ab0925031c12aa01b391c5bd509bbc296f30d65a843dd226d23a1ba82f1478233e22aa21a3a"
+    },
+    {
+      "id": "prof-cust-02",
+      "email": "rohan@dineease.demo",
+      "fullName": "Rohan Kulkarni",
+      "phone": "+91 98802 14509",
+      "role": "customer",
+      "dietaryPreference": "veg",
+      "emailVerified": true,
+      "avatarColor": "#70513B",
+      "favoriteItemIds": [
+        "item-paneer-tikka",
+        "item-masala-dosa"
+      ],
+      "createdAt": "2026-11-08T12:57:28.478Z",
+      "passwordHash": "10fb6ed1377ee35e8a0937d77ca2ac2d:2481414e3b46402ecc231eff27d5b7982e7f16a49937ce495f975035acf4e8d8d1035ca036be420bcb4f347c49cf0f91680acaba74952d7060e55e7c5241f28c"
+    },
+    {
+      "id": "prof-waiter-01",
+      "email": "waiter@cinnamontable.demo",
+      "fullName": "Arjun Verma",
+      "phone": "+91 99001 44510",
+      "role": "waiter",
+      "dietaryPreference": "all",
+      "emailVerified": true,
+      "avatarColor": "#987354",
+      "favoriteItemIds": [],
+      "createdAt": "2026-08-27T12:57:28.548Z",
+      "passwordHash": "db0c3547b5ed9f0b0863a8f9c0514d3b:18751942af19bd531d0d9f545a218d084da184c04a7b75b65f3055c417055f84c456e7d71c07cf5b36e425aece466248bc15ecea481a56a1f3f345232be19a57"
+    },
+    {
+      "id": "prof-chef-01",
+      "email": "chef@cinnamontable.demo",
+      "fullName": "Chef Vikram Nair",
+      "phone": "+91 99001 44512",
+      "role": "chef",
+      "dietaryPreference": "all",
+      "emailVerified": true,
+      "avatarColor": "#BF9874",
+      "favoriteItemIds": [],
+      "createdAt": "2026-09-01T12:57:28.599Z",
+      "passwordHash": "32910ded54bc0fd4424010baa393e852:e0d87d0707196237b34a63f48c1589e295ae8fc7be3e903ab8e4530a7187b44d5430cfd74f6e711d3cbbbf4397f3fe00b599c2e4768a2899a45f392d6f59bc9b"
+    },
+    {
+      "id": "prof-admin-01",
+      "email": "admin@cinnamontable.demo",
+      "fullName": "Meera Deshmukh",
+      "phone": "+91 98451 88700",
+      "role": "admin",
+      "dietaryPreference": "all",
+      "emailVerified": true,
+      "avatarColor": "#493729",
+      "favoriteItemIds": [],
+      "createdAt": "2026-08-02T12:57:28.649Z",
+      "passwordHash": "64e2891825f5dce55e181a88c497e441:63e4316559ee75bbf34757b314edc7bcbdef78f1c86a94d365864ae6e358436e7ed685adf9284ec904a7147da830d3de2e4596bbe354dc32e51ba420c7776d13"
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-cinnamon-table-01",
+      "name": "The Cinnamon Table",
+      "slug": "the-cinnamon-table",
+      "tagline": "Contemporary Indian & Artisanal Kitchen",
+      "description": "A warm neighborhood dining room in Indiranagar celebrating slow-simmered regional classics, hand-rolled pastas, and small-batch craft beverages.",
+      "address": "412, 100 Feet Road, Indiranagar, Bengaluru 560038",
+      "phone": "+91 80 4123 8890",
+      "email": "hello@thecinnamontable.in",
+      "gstin": "29AABCT8421R1Z9",
+      "taxRate": 5,
+      "serviceChargeRate": 5,
+      "openingHours": "11:30 AM – 11:30 PM",
+      "isActive": true
+    }
+  ],
+  "restaurant_staff": [
+    {
+      "id": "rstaff-01",
+      "restaurantId": "rest-cinnamon-table-01",
+      "profileId": "prof-admin-01",
+      "staffRole": "admin",
+      "isActive": true,
+      "createdAt": "2026-08-02T12:57:28.703Z"
+    },
+    {
+      "id": "rstaff-02",
+      "restaurantId": "rest-cinnamon-table-01",
+      "profileId": "prof-waiter-01",
+      "staffRole": "waiter",
+      "isActive": true,
+      "createdAt": "2026-08-27T12:57:28.703Z"
+    },
+    {
+      "id": "rstaff-03",
+      "restaurantId": "rest-cinnamon-table-01",
+      "profileId": "prof-chef-01",
+      "staffRole": "chef",
+      "isActive": true,
+      "createdAt": "2026-09-01T12:57:28.703Z"
+    }
+  ],
+  "restaurant_tables": [
+    {
+      "id": "tbl-01",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableNumber": "T01",
+      "displayName": "Table 01",
+      "zone": "Courtyard",
+      "capacity": 2,
+      "isActive": true,
+      "status": "available"
+    },
+    {
+      "id": "tbl-02",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableNumber": "T02",
+      "displayName": "Table 02",
+      "zone": "Courtyard",
+      "capacity": 4,
+      "isActive": true,
+      "status": "occupied"
+    },
+    {
+      "id": "tbl-03",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableNumber": "T03",
+      "displayName": "Table 03",
+      "zone": "Main Dining",
+      "capacity": 4,
+      "isActive": true,
+      "status": "available"
+    },
+    {
+      "id": "tbl-04",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableNumber": "T04",
+      "displayName": "Table 04",
+      "zone": "Main Dining",
+      "capacity": 6,
+      "isActive": true,
+      "status": "occupied"
+    },
+    {
+      "id": "tbl-05",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableNumber": "T05",
+      "displayName": "Chef's Counter",
+      "zone": "Kitchen Bar",
+      "capacity": 2,
+      "isActive": true,
+      "status": "available"
+    },
+    {
+      "id": "tbl-06",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableNumber": "T06",
+      "displayName": "Table 06",
+      "zone": "Terrace",
+      "capacity": 4,
+      "isActive": true,
+      "status": "available"
+    },
+    {
+      "id": "tbl-07",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableNumber": "T07",
+      "displayName": "Table 07",
+      "zone": "Terrace",
+      "capacity": 6,
+      "isActive": false,
+      "status": "inactive"
+    },
+    {
+      "id": "tbl-08",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableNumber": "T08",
+      "displayName": "Table 08",
+      "zone": "Main Dining",
+      "capacity": 4,
+      "isActive": true,
+      "status": "available"
+    }
+  ],
+  "qr_tokens": [
+    {
+      "id": "qr-tbl-01",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-01",
+      "tableNumber": "T01",
+      "token": "DE-T01-8440A1272FA0E5EFA0200794FF9843F1",
+      "signature": "de02e1b2cd41691fc414127def1af1c7f88e16d0be515c35ca627c6f69ac1b17",
+      "expiresAt": "2026-12-30T12:57:28.703Z",
+      "isRevoked": false,
+      "createdAt": "2026-11-20T12:57:28.705Z"
+    },
+    {
+      "id": "qr-tbl-02",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-02",
+      "tableNumber": "T02",
+      "token": "DE-T02-78336CC637F0DCC2B07C9666033FF11C",
+      "signature": "17001bd0173c6ac6e9a83c369b2a388956767550e68b2b32079cd551582edae2",
+      "expiresAt": "2026-12-30T12:57:28.703Z",
+      "isRevoked": false,
+      "createdAt": "2026-11-20T12:57:28.705Z"
+    },
+    {
+      "id": "qr-tbl-03",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-03",
+      "tableNumber": "T03",
+      "token": "DE-T03-7D1E5B9A4C2F80E3",
+      "signature": "b9834041be24c06616498df6c6be568e6e64c2adc29e1b9779f87a29c8172105",
+      "expiresAt": "2026-12-30T12:57:28.703Z",
+      "isRevoked": false,
+      "createdAt": "2026-11-20T12:57:28.705Z"
+    },
+    {
+      "id": "qr-tbl-04",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-04",
+      "tableNumber": "T04",
+      "token": "DE-T04-1B95C32B71C6EF3B53347780B65DE7EA",
+      "signature": "96579a989a16342b35d52af79e37373d9e8861ed9d63a9f30d3b2eb589bba2f4",
+      "expiresAt": "2026-12-30T12:57:28.703Z",
+      "isRevoked": false,
+      "createdAt": "2026-11-20T12:57:28.705Z"
+    },
+    {
+      "id": "qr-tbl-05",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-05",
+      "tableNumber": "T05",
+      "token": "DE-T05-C49E928FE2652904C3474F19F811534A",
+      "signature": "36a9550c287c541a43f6c896989f3cd4ce7cc25029be2728b9f1e9a7278e7041",
+      "expiresAt": "2026-12-30T12:57:28.703Z",
+      "isRevoked": false,
+      "createdAt": "2026-11-20T12:57:28.705Z"
+    },
+    {
+      "id": "qr-tbl-06",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-06",
+      "tableNumber": "T06",
+      "token": "DE-T06-4BDFE5293C83F251A4D32BE9C90943CD",
+      "signature": "e64a8230f3e3679c2b2e7d4da6d5b73cbc8ceabaf9ba37bc3a2ccf26d1f46bcf",
+      "expiresAt": "2026-12-30T12:57:28.703Z",
+      "isRevoked": false,
+      "createdAt": "2026-11-20T12:57:28.705Z"
+    },
+    {
+      "id": "qr-tbl-08",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-08",
+      "tableNumber": "T08",
+      "token": "DE-T08-9F4A2C7E1B8D30A6",
+      "signature": "2e791d02799f803cd4dee8898d6b287985da6e1c77468f688ab10bb668a219a8",
+      "expiresAt": "2026-12-30T12:57:28.703Z",
+      "isRevoked": false,
+      "createdAt": "2026-11-20T12:57:28.705Z"
+    },
+    {
+      "id": "qr-expired-demo",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-01",
+      "tableNumber": "T01",
+      "token": "DE-T01-EXPIRED-DEMO-TOKEN",
+      "signature": "76ebdb10747869b9cbbe2869483df498a76fc8109fad6fbac34c4ca9be4519c0",
+      "expiresAt": "2026-11-28T12:57:28.703Z",
+      "isRevoked": false,
+      "createdAt": "2026-10-26T12:57:28.705Z"
+    },
+    {
+      "id": "qr-revoked-demo",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-03",
+      "tableNumber": "T03",
+      "token": "DE-T03-REVOKED-DEMO-TOKEN",
+      "signature": "93f25fbd3278af9d3a64c8342ac9360534485d33a79afbf1b91dc4dc24e9ccf7",
+      "expiresAt": "2026-12-30T12:57:28.703Z",
+      "isRevoked": true,
+      "revokedReason": "Table QR rotated by manager during shift audit",
+      "createdAt": "2026-11-15T12:57:28.705Z"
+    }
+  ],
+  "table_sessions": [
+    {
+      "id": "sess-demo-t02",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-02",
+      "qrTokenId": "qr-tbl-02",
+      "inviteCode": "T02-A4F81B",
+      "status": "active",
+      "otpVerified": true,
+      "hostMemberId": "mem-t02-01",
+      "createdAt": "2026-11-30T12:27:28.706Z",
+      "expiresAt": "2026-12-30T12:57:28.703Z"
+    },
+    {
+      "id": "sess-demo-t04",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-04",
+      "qrTokenId": "qr-tbl-04",
+      "inviteCode": "T04-9B2C11",
+      "status": "active",
+      "otpVerified": true,
+      "hostMemberId": "mem-t04-01",
+      "createdAt": "2026-11-30T11:45:28.706Z",
+      "expiresAt": "2026-12-30T12:57:28.703Z"
+    },
+    {
+      "id": "sess-past-01",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-08",
+      "qrTokenId": "qr-tbl-08",
+      "inviteCode": "T08-PAST01",
+      "status": "completed",
+      "otpVerified": true,
+      "hostMemberId": "mem-past-01",
+      "createdAt": "2026-11-29T10:57:28.706Z",
+      "expiresAt": "2026-12-30T12:57:28.703Z"
+    },
+    {
+      "id": "sess-past-02",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-03",
+      "qrTokenId": "qr-tbl-03",
+      "inviteCode": "T03-PAST02",
+      "status": "completed",
+      "otpVerified": true,
+      "hostMemberId": "mem-past-02",
+      "createdAt": "2026-11-27T08:57:28.706Z",
+      "expiresAt": "2026-12-30T12:57:28.703Z"
+    },
+    {
+      "id": "sess-bcd8fa1f",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-08",
+      "qrTokenId": "qr-tbl-08",
+      "inviteCode": "T08-59E843",
+      "status": "closed",
+      "otpVerified": true,
+      "hostMemberId": "mem-73084d03",
+      "createdAt": "2026-11-30T12:57:59.164Z",
+      "expiresAt": "2026-11-30T16:57:59.164Z"
+    }
+  ],
+  "session_members": [
+    {
+      "id": "mem-t02-01",
+      "sessionId": "sess-demo-t02",
+      "profileId": "prof-cust-02",
+      "guestName": "Rohan Kulkarni",
+      "contactInfo": "+91 98802 14509",
+      "avatarInitials": "RK",
+      "avatarColor": "#70513B",
+      "isHost": true,
+      "otpVerified": true,
+      "scopedToken": "gst_PnNPUD5CIxEiJ-aFc_s9SkT_FzcV0KNw",
+      "joinedAt": "2026-11-30T12:27:28.706Z"
+    },
+    {
+      "id": "mem-t04-01",
+      "sessionId": "sess-demo-t04",
+      "profileId": null,
+      "guestName": "Kabir Mehta",
+      "contactInfo": "+91 98451 11223",
+      "avatarInitials": "KM",
+      "avatarColor": "#987354",
+      "isHost": true,
+      "otpVerified": true,
+      "scopedToken": "gst_GignvHh44W-6rt9xPZnZvEIX7PudZILd",
+      "joinedAt": "2026-11-30T11:45:28.706Z"
+    },
+    {
+      "id": "mem-past-01",
+      "sessionId": "sess-past-01",
+      "profileId": "prof-cust-01",
+      "guestName": "Ananya Sharma",
+      "contactInfo": "+91 98450 23190",
+      "avatarInitials": "AS",
+      "avatarColor": "#987354",
+      "isHost": true,
+      "otpVerified": true,
+      "scopedToken": "gst_AAq0cHsbC9ZoGTta-Mob-3bV9rCaQi4M",
+      "joinedAt": "2026-11-29T10:57:28.706Z"
+    },
+    {
+      "id": "mem-past-02",
+      "sessionId": "sess-past-02",
+      "profileId": "prof-cust-01",
+      "guestName": "Ananya Sharma",
+      "contactInfo": "+91 98450 23190",
+      "avatarInitials": "AS",
+      "avatarColor": "#987354",
+      "isHost": true,
+      "otpVerified": true,
+      "scopedToken": "gst_Fl8Hz_Q3lQaYVltmXvW_FTVFgrbbVD3n",
+      "joinedAt": "2026-11-27T08:57:28.706Z"
+    },
+    {
+      "id": "mem-73084d03",
+      "sessionId": "sess-bcd8fa1f",
+      "profileId": null,
+      "guestName": "Test Guest",
+      "avatarInitials": "TG",
+      "avatarColor": "#A47D5B",
+      "isHost": true,
+      "otpVerified": true,
+      "scopedToken": "gst_vk_XILfTCkyLRYNwosgYqsaP-fNfJbDM",
+      "joinedAt": "2026-11-30T12:57:59.164Z"
+    },
+    {
+      "id": "mem-78de1919",
+      "sessionId": "sess-bcd8fa1f",
+      "profileId": null,
+      "guestName": "E2E Tester",
+      "avatarInitials": "ET",
+      "avatarColor": "#A47D5B",
+      "isHost": false,
+      "otpVerified": true,
+      "scopedToken": "gst_vXjd4OXXHzzwBMSdlSp_xBONPqM1BWD2",
+      "joinedAt": "2026-11-30T12:59:31.682Z"
+    },
+    {
+      "id": "mem-40bcf646",
+      "sessionId": "sess-bcd8fa1f",
+      "profileId": null,
+      "guestName": "E2E Tester",
+      "avatarInitials": "ET",
+      "avatarColor": "#8A6347",
+      "isHost": false,
+      "otpVerified": true,
+      "scopedToken": "gst_4mtI0awvSyTx7-941CFmSJVGy2gY7ua-",
+      "joinedAt": "2026-11-30T12:59:55.446Z",
+      "contactInfo": "9876543210"
+    },
+    {
+      "id": "mem-abd87616",
+      "sessionId": "sess-bcd8fa1f",
+      "profileId": null,
+      "guestName": "E2E Tester 2",
+      "avatarInitials": "E2",
+      "avatarColor": "#987354",
+      "isHost": false,
+      "otpVerified": true,
+      "scopedToken": "gst_Y3JWf5klBZ4L6vzOdMv2SVJeNcHf1xMP",
+      "joinedAt": "2026-11-30T13:00:06.487Z"
+    }
+  ],
+  "waiter_requests": [
+    {
+      "id": "wreq-e2077b88",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-08",
+      "sessionId": "sess-bcd8fa1f",
+      "guestName": "E2E Tester",
+      "contactInfo": "9876543210",
+      "requestType": "menu_access",
+      "note": "E2E verification",
+      "status": "verified",
+      "assignedWaiterId": "prof-waiter-01",
+      "createdAt": "2026-11-30T12:59:55.468Z",
+      "updatedAt": "2026-11-30T12:59:55.638Z"
+    },
+    {
+      "id": "wreq-demo-01",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-02",
+      "sessionId": "sess-demo-t02",
+      "guestName": "Rohan Kulkarni",
+      "contactInfo": "+91 98802 14509",
+      "requestType": "menu_access",
+      "note": "Seated in Courtyard, requesting menu verification.",
+      "status": "verified",
+      "assignedWaiterId": "prof-waiter-01",
+      "createdAt": "2026-11-30T12:26:16.706Z",
+      "updatedAt": "2026-11-30T12:27:28.706Z"
+    }
+  ],
+  "otp_verifications": [
+    {
+      "id": "otp-14dc47a4",
+      "waiterRequestId": "wreq-e2077b88",
+      "sessionId": "sess-bcd8fa1f",
+      "contactInfo": "9876543210",
+      "otpHash": "e4939db816d6a946e423902f1480a0e1:93771e5ce9e0df59fd56e8340d00bdd4d62b5ab879bcb065e3456cb02dfb71686312888f6038c3946436dbd2e1ddd7ecf2757d45aacebe2d7a0177feca973547",
+      "attempts": 0,
+      "maxAttempts": 5,
+      "isVerified": true,
+      "expiresAt": "2026-11-30T13:04:55.531Z",
+      "createdAt": "2026-11-30T12:59:55.530Z"
+    }
+  ],
+  "menu_categories": [
+    {
+      "id": "cat-veg",
+      "restaurantId": "rest-cinnamon-table-01",
+      "name": "Vegetarian",
+      "description": "Classic Indian & vegetarian specialties crafted fresh",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "cat-nonveg",
+      "restaurantId": "rest-cinnamon-table-01",
+      "name": "Non-Vegetarian",
+      "description": "Biryanis, tandoori grills & coastal curries",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "cat-starters",
+      "restaurantId": "rest-cinnamon-table-01",
+      "name": "Starters",
+      "description": "Crisp appetisers & small plates fresh off the grill and wok",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "cat-italian",
+      "restaurantId": "rest-cinnamon-table-01",
+      "name": "Italian and Continental",
+      "description": "Stone-baked pizzas, creamy pastas & gourmet burgers",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "cat-chinese",
+      "restaurantId": "rest-cinnamon-table-01",
+      "name": "Chinese",
+      "description": "Smoky wok noodles, fried rice, rolls & spicy stir-fries",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "cat-desserts",
+      "restaurantId": "rest-cinnamon-table-01",
+      "name": "Desserts",
+      "description": "Warm chocolate bakes, cakes & classic Indian sweets",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "cat-beverages",
+      "restaurantId": "rest-cinnamon-table-01",
+      "name": "Beverages",
+      "description": "Cold brew coffee, thick shakes, smoothies & coolers",
+      "sortOrder": 7,
+      "isActive": true
+    }
+  ],
+  "menu_items": [
+    {
+      "id": "item-paneer-tikka",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-veg",
+      "name": "Paneer Tikka",
+      "description": "Charcoal-grilled cottage cheese cubes marinated in spiced yogurt, Kashmiri chili, and roasted cumin, served with mint chutney.",
+      "priceInr": 340,
+      "imageUrl": "/images/dishes/paneer-tikka.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": true,
+      "prepTimeMins": 15,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Mild",
+        "Medium",
+        "Smoky"
+      ],
+      "addons": [
+        {
+          "id": "add-mint-chutney",
+          "name": "Extra Mint & Coriander Chutney",
+          "priceInr": 40
+        },
+        {
+          "id": "add-butter-naan",
+          "name": "Tandoori Butter Naan",
+          "priceInr": 75
+        }
+      ]
+    },
+    {
+      "id": "item-kadai-paneer",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-veg",
+      "name": "Kadai Paneer",
+      "description": "Paneer and crisp bell peppers tossed in a freshly pounded coriander-red chili kadai masala.",
+      "priceInr": 350,
+      "imageUrl": "/images/dishes/kadai-paneer.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 18,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Medium",
+        "Spicy"
+      ],
+      "addons": [
+        {
+          "id": "add-garlic-naan",
+          "name": "Garlic Butter Naan",
+          "priceInr": 85
+        }
+      ]
+    },
+    {
+      "id": "item-shahi-paneer",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-veg",
+      "name": "Shahi Paneer",
+      "description": "Soft cottage cheese simmered in a velvety saffron, cashew, and cardamom cream gravy.",
+      "priceInr": 360,
+      "imageUrl": "/images/dishes/shahi-paneer.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": true,
+      "isBestseller": false,
+      "prepTimeMins": 18,
+      "rating": 4.7,
+      "spiceLevels": [
+        "Mild",
+        "Classic"
+      ],
+      "addons": [
+        {
+          "id": "add-butter-roti",
+          "name": "Tandoori Butter Roti",
+          "priceInr": 55
+        }
+      ]
+    },
+    {
+      "id": "item-palak-paneer",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-veg",
+      "name": "Palak Paneer",
+      "description": "Blanched baby spinach puree tempered with roasted garlic, cumin, and gentle spices folded with paneer.",
+      "priceInr": 340,
+      "imageUrl": "/images/dishes/palak-paneer.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 16,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Mild",
+        "Medium"
+      ],
+      "addons": [
+        {
+          "id": "add-jeera-rice",
+          "name": "Steamed Jeera Rice",
+          "priceInr": 130
+        }
+      ]
+    },
+    {
+      "id": "item-malai-kofta",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-veg",
+      "name": "Malai Kofta",
+      "description": "Crisp potato-paneer dumplings stuffed with pistachios and raisins, served in a rich honey-cashew gravy.",
+      "priceInr": 365,
+      "imageUrl": "/images/dishes/malai-kofta.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": true,
+      "isBestseller": false,
+      "prepTimeMins": 20,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Mild",
+        "Classic"
+      ],
+      "addons": [
+        {
+          "id": "add-laccha-paratha",
+          "name": "Flaky Laccha Paratha",
+          "priceInr": 80
+        }
+      ]
+    },
+    {
+      "id": "item-veg-biryani",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-veg",
+      "name": "Veg Biryani",
+      "description": "Long-grain saffron basmati rice slow-cooked on dum with garden vegetables, mint, and caramelized onions, served with raita.",
+      "priceInr": 320,
+      "imageUrl": "/images/dishes/veg-biryani.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": true,
+      "prepTimeMins": 22,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Mild",
+        "Medium",
+        "Fiery"
+      ],
+      "addons": [
+        {
+          "id": "add-boondi-raita",
+          "name": "Extra Burani Raita",
+          "priceInr": 55
+        }
+      ]
+    },
+    {
+      "id": "item-veg-fried-rice",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-veg",
+      "extraCategories": [
+        "Chinese"
+      ],
+      "name": "Veg Fried Rice",
+      "description": "Wok-tossed fragrant rice with finely diced carrots, French beans, spring onions, and light soy seasoning.",
+      "priceInr": 260,
+      "imageUrl": "/images/dishes/veg-fried-rice.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 14,
+      "rating": 4.6,
+      "spiceLevels": [
+        "Classic",
+        "Schezwan"
+      ],
+      "addons": [
+        {
+          "id": "add-schezwan-dip",
+          "name": "House Schezwan Sauce",
+          "priceInr": 40
+        }
+      ]
+    },
+    {
+      "id": "item-masala-dosa",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-veg",
+      "name": "Masala Dosa",
+      "description": "Golden fermented rice-lentil crepe filled with spiced potato-onion masala, served with coconut chutney and piping hot sambar.",
+      "priceInr": 210,
+      "imageUrl": "/images/dishes/masala-dosa.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": true,
+      "prepTimeMins": 12,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Classic",
+        "Mysore Red Chili"
+      ],
+      "addons": [
+        {
+          "id": "add-ghee-roast",
+          "name": "Pure Cow Ghee Finish",
+          "priceInr": 45
+        }
+      ]
+    },
+    {
+      "id": "item-rava-dosa",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-veg",
+      "name": "Rava Dosa",
+      "description": "Crisp netted semolina and rice crepe studded with black pepper, curry leaves, and cashews, paired with trio of chutneys.",
+      "priceInr": 225,
+      "imageUrl": "/images/dishes/rava-dosa.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 14,
+      "rating": 4.7,
+      "spiceLevels": [
+        "Classic",
+        "Onion Roast"
+      ],
+      "addons": [
+        {
+          "id": "add-extra-sambar",
+          "name": "Extra Sambar Bowl",
+          "priceInr": 40
+        }
+      ]
+    },
+    {
+      "id": "item-chole-bhature",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-veg",
+      "name": "Chole Bhature",
+      "description": "Pindi-style slow-simmered spiced chickpeas served alongside two fluffy golden bhature, pickled onions, and green chili.",
+      "priceInr": 260,
+      "imageUrl": "/images/dishes/chole-bhature.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": true,
+      "prepTimeMins": 15,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Medium",
+        "Chatpata Spicy"
+      ],
+      "addons": [
+        {
+          "id": "add-extra-bhatura",
+          "name": "Single Extra Bhatura",
+          "priceInr": 65
+        }
+      ]
+    },
+    {
+      "id": "item-dal-makhani",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-veg",
+      "name": "Dal Makhani",
+      "description": "Whole black urad lentils slow-simmered overnight with heirloom tomatoes, ginger juliennes, white butter, and cream.",
+      "priceInr": 330,
+      "imageUrl": "/images/dishes/dal-makhani.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": true,
+      "prepTimeMins": 15,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Classic",
+        "Medium"
+      ],
+      "addons": [
+        {
+          "id": "add-garlic-naan-2",
+          "name": "Tandoori Garlic Naan",
+          "priceInr": 85
+        }
+      ]
+    },
+    {
+      "id": "item-mushroom-masala",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-veg",
+      "name": "Mushroom Masala",
+      "description": "Tender button mushrooms braised in a caramelized onion, tomato, and roasted kasuri methi masala.",
+      "priceInr": 325,
+      "imageUrl": "/images/dishes/mushroom-masala.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 16,
+      "rating": 4.7,
+      "spiceLevels": [
+        "Mild",
+        "Medium",
+        "Spicy"
+      ],
+      "addons": [
+        {
+          "id": "add-tandoori-roti",
+          "name": "Whole Wheat Roti",
+          "priceInr": 50
+        }
+      ]
+    },
+    {
+      "id": "item-chicken-biryani",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-nonveg",
+      "name": "Chicken Biryani",
+      "description": "Hyderabadi dum-cooked aged basmati layered with succulent spice-marinated chicken, saffron, mint, and fried shallots.",
+      "priceInr": 390,
+      "imageUrl": "/images/dishes/chicken-biryani.jpg",
+      "isVeg": false,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": true,
+      "prepTimeMins": 22,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Mild",
+        "Medium",
+        "Hyderabadi Spicy"
+      ],
+      "addons": [
+        {
+          "id": "add-mirchi-salan",
+          "name": "Mirchi Ka Salan",
+          "priceInr": 60
+        }
+      ]
+    },
+    {
+      "id": "item-mutton-biryani",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-nonveg",
+      "name": "Mutton Biryani",
+      "description": "Slow-braised tender goat cuts layered under aromatic saffron basmati and whole garam masala, served with raita.",
+      "priceInr": 480,
+      "imageUrl": "/images/dishes/mutton-biryani.jpg",
+      "isVeg": false,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": true,
+      "prepTimeMins": 25,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Medium",
+        "Spiced"
+      ],
+      "addons": [
+        {
+          "id": "add-boiled-egg",
+          "name": "Add Spiced Boiled Egg",
+          "priceInr": 40
+        }
+      ]
+    },
+    {
+      "id": "item-butter-chicken",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-nonveg",
+      "name": "Butter Chicken",
+      "description": "Charcoal-roasted tandoori chicken simmered in velvety tomato-butter makhani sauce finished with fenugreek leaves.",
+      "priceInr": 420,
+      "imageUrl": "/images/dishes/butter-chicken.jpg",
+      "isVeg": false,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": true,
+      "prepTimeMins": 20,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Mild",
+        "Classic",
+        "Medium"
+      ],
+      "addons": [
+        {
+          "id": "add-naan-bc",
+          "name": "Blistered Garlic Butter Naan",
+          "priceInr": 85
+        }
+      ]
+    },
+    {
+      "id": "item-chicken-tikka",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-nonveg",
+      "name": "Chicken Tikka",
+      "description": "Boneless chicken skewers marinated in hung curd, Kashmiri chili, and ginger-garlic, roasted over glowing charcoal.",
+      "priceInr": 360,
+      "imageUrl": "/images/dishes/chicken-tikka.jpg",
+      "isVeg": false,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 16,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Classic",
+        "Smoky Spicy"
+      ],
+      "addons": [
+        {
+          "id": "add-mint-yogurt",
+          "name": "Mint Yogurt Dip",
+          "priceInr": 40
+        }
+      ]
+    },
+    {
+      "id": "item-chicken-65",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-nonveg",
+      "name": "Chicken 65",
+      "description": "Crispy South Indian spiced chicken morsels tempered with crackling curry leaves, garlic, and green chilies.",
+      "priceInr": 340,
+      "imageUrl": "/images/dishes/chicken-65.jpg",
+      "isVeg": false,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": true,
+      "prepTimeMins": 15,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Medium",
+        "Fiery"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-chicken-lollipop",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-nonveg",
+      "name": "Chicken Lollipop",
+      "description": "Frenched crisp chicken drumettes glazed in fiery garlic-chili schezwan reduction with scallions.",
+      "priceInr": 350,
+      "imageUrl": "/images/dishes/chicken-lollipop.jpg",
+      "isVeg": false,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 16,
+      "rating": 4.7,
+      "spiceLevels": [
+        "Crispy Dry",
+        "Saucy Schezwan"
+      ],
+      "addons": [
+        {
+          "id": "add-schezwan-lolly",
+          "name": "Extra Schezwan Dip",
+          "priceInr": 40
+        }
+      ]
+    },
+    {
+      "id": "item-chicken-fried-rice",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-nonveg",
+      "extraCategories": [
+        "Chinese"
+      ],
+      "name": "Chicken Fried Rice",
+      "description": "Smoky high-flame wok fried rice tossed with tender diced chicken, egg, spring onions, and roasted garlic.",
+      "priceInr": 310,
+      "imageUrl": "/images/dishes/chicken-fried-rice.jpg",
+      "isVeg": false,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 15,
+      "rating": 4.7,
+      "spiceLevels": [
+        "Classic",
+        "Schezwan Spicy"
+      ],
+      "addons": [
+        {
+          "id": "add-chili-oil",
+          "name": "House Chili Crisp",
+          "priceInr": 45
+        }
+      ]
+    },
+    {
+      "id": "item-tandoori-chicken",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-nonveg",
+      "name": "Tandoori Chicken",
+      "description": "Half spring chicken marinated overnight in spiced yogurt and mustard oil, clay-oven roasted until smoky and juicy.",
+      "priceInr": 410,
+      "imageUrl": "/images/dishes/tandoori-chicken.jpg",
+      "isVeg": false,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": false,
+      "prepTimeMins": 22,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Classic",
+        "Charred Spicy"
+      ],
+      "addons": [
+        {
+          "id": "add-masala-onion",
+          "name": "Pickled Masala Onions",
+          "priceInr": 35
+        }
+      ]
+    },
+    {
+      "id": "item-fish-curry",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-nonveg",
+      "name": "Fish Curry",
+      "description": "Coastal seer fish simmered in tangy coconut milk, tamarind, turmeric, and tempered curry leaf masala.",
+      "priceInr": 430,
+      "imageUrl": "/images/dishes/fish-curry.jpg",
+      "isVeg": false,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": true,
+      "isBestseller": false,
+      "prepTimeMins": 20,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Mild Coastal",
+        "Malabar Spicy"
+      ],
+      "addons": [
+        {
+          "id": "add-steamed-rice",
+          "name": "Steamed Matta / Basmati Rice",
+          "priceInr": 120
+        }
+      ]
+    },
+    {
+      "id": "item-fish-fry",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-nonveg",
+      "name": "Fish Fry",
+      "description": "Tawa-seared marinated fish fillets coated in Tellicherry pepper, turmeric, and ginger-garlic crust with lime wedges.",
+      "priceInr": 395,
+      "imageUrl": "/images/dishes/fish-fry.jpg",
+      "isVeg": false,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 16,
+      "rating": 4.7,
+      "spiceLevels": [
+        "Medium",
+        "Coastal Fiery"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-prawn-masala",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-nonveg",
+      "name": "Prawn Masala",
+      "description": "Juicy tiger prawns folded into a rich roasted onion, tomato, coconut, and aromatic garam masala curry.",
+      "priceInr": 465,
+      "imageUrl": "/images/dishes/prawn-masala.jpg",
+      "isVeg": false,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": true,
+      "isBestseller": false,
+      "prepTimeMins": 18,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Medium",
+        "Spicy"
+      ],
+      "addons": [
+        {
+          "id": "add-malabar-parotta",
+          "name": "Flaky Malabar Parotta",
+          "priceInr": 75
+        }
+      ]
+    },
+    {
+      "id": "item-egg-curry",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-nonveg",
+      "name": "Egg Curry",
+      "description": "Farm-fresh boiled eggs simmered in a slow-cooked spiced onion-tomato dhaba gravy topped with fresh coriander.",
+      "priceInr": 270,
+      "imageUrl": "/images/dishes/egg-curry.jpg",
+      "isVeg": false,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 15,
+      "rating": 4.6,
+      "spiceLevels": [
+        "Mild",
+        "Medium",
+        "Dhaba Spicy"
+      ],
+      "addons": [
+        {
+          "id": "add-jeera-rice-egg",
+          "name": "Jeera Rice",
+          "priceInr": 125
+        }
+      ]
+    },
+    {
+      "id": "item-hara-bhara-kebab",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-starters",
+      "name": "Hara Bhara Kebab",
+      "description": "Pan-seared spinach, green pea, and roasted potato patties stuffed with spiced paneer and crowned with toasted cashews.",
+      "priceInr": 265,
+      "imageUrl": "/images/dishes/hara-bhara-kebab.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 14,
+      "rating": 4.7,
+      "spiceLevels": [
+        "Mild",
+        "Medium"
+      ],
+      "addons": [
+        {
+          "id": "add-tamarind-dip",
+          "name": "Date Tamarind Chutney",
+          "priceInr": 35
+        }
+      ]
+    },
+    {
+      "id": "item-paneer-65",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-starters",
+      "name": "Paneer 65",
+      "description": "Crisp batter-fried cottage cheese tossed with curry leaves, green chili, crushed garlic, and spiced yogurt glaze.",
+      "priceInr": 310,
+      "imageUrl": "/images/dishes/paneer-65.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": false,
+      "prepTimeMins": 14,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Medium",
+        "Fiery"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-crispy-corn",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-starters",
+      "name": "Crispy Corn",
+      "description": "Golden-fried sweet corn kernels tossed with diced bell peppers, cracked black pepper, spring onions, and tangy lime.",
+      "priceInr": 245,
+      "imageUrl": "/images/dishes/crispy-corn.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": true,
+      "prepTimeMins": 12,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Classic Tangy",
+        "Spicy Pepper"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-veg-manchurian",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-starters",
+      "name": "Veg Manchurian",
+      "description": "Crispy mixed vegetable dumplings wok-tossed in savory garlic, ginger, soy, and scallion Manchurian glaze.",
+      "priceInr": 265,
+      "imageUrl": "/images/dishes/veg-manchurian.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": true,
+      "prepTimeMins": 15,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Dry",
+        "Semi-Gravy"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-gobi-manchurian",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-starters",
+      "name": "Gobi Manchurian",
+      "description": "Crunchy cauliflower florets glazed in caramelized garlic-soy chili sauce and garnished with fresh spring greens.",
+      "priceInr": 255,
+      "imageUrl": "/images/dishes/gobi-manchurian.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 15,
+      "rating": 4.7,
+      "spiceLevels": [
+        "Dry",
+        "Gravy"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-chicken-wings",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-starters",
+      "name": "Chicken Wings",
+      "description": "Six succulent glazed chicken wings tossed in smoky honey-sriracha and roasted garlic butter.",
+      "priceInr": 345,
+      "imageUrl": "/images/dishes/chicken-wings.jpg",
+      "isVeg": false,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": true,
+      "prepTimeMins": 16,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Smoky BBQ",
+        "Hot Buffalo"
+      ],
+      "addons": [
+        {
+          "id": "add-ranch",
+          "name": "Herb Garlic Ranch Dip",
+          "priceInr": 45
+        }
+      ]
+    },
+    {
+      "id": "item-chilli-chicken",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-starters",
+      "extraCategories": [
+        "Chinese"
+      ],
+      "name": "Chilli Chicken",
+      "description": "Wok-seared crispy chicken cubes tossed with bell peppers, green chilies, soy, and cracked pepper.",
+      "priceInr": 350,
+      "imageUrl": "/images/dishes/chilli-chicken.jpg",
+      "isVeg": false,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": true,
+      "prepTimeMins": 16,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Medium Dry",
+        "Fiery Gravy"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-pepper-chicken",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-starters",
+      "name": "Pepper Chicken",
+      "description": "Aromatic South Indian roast chicken pan-tossed with freshly cracked Malabar black pepper, fennel, and curry leaves.",
+      "priceInr": 360,
+      "imageUrl": "/images/dishes/pepper-chicken.jpg",
+      "isVeg": false,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": true,
+      "isBestseller": false,
+      "prepTimeMins": 18,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Medium",
+        "Peppercorn Fiery"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-margherita-pizza",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-italian",
+      "name": "Margherita Pizza",
+      "description": "Stone-baked hand-stretched crust topped with San Marzano tomato sauce, fresh buffalo mozzarella, and basil leaves.",
+      "priceInr": 360,
+      "imageUrl": "/images/dishes/margherita-pizza.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": true,
+      "prepTimeMins": 16,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Classic",
+        "Chili Flakes"
+      ],
+      "addons": [
+        {
+          "id": "add-extra-cheese",
+          "name": "Extra Mozzarella Pull",
+          "priceInr": 75
+        }
+      ]
+    },
+    {
+      "id": "item-farmhouse-pizza",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-italian",
+      "name": "Farmhouse Pizza",
+      "description": "Loaded with charred bell peppers, sweet corn, mushrooms, olives, red onions, and melted mozzarella over herb tomato sauce.",
+      "priceInr": 440,
+      "imageUrl": "/images/dishes/farmhouse-pizza.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 18,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Classic",
+        "Jalapeño Kick"
+      ],
+      "addons": [
+        {
+          "id": "add-olives",
+          "name": "Extra Black Olives & Corn",
+          "priceInr": 55
+        }
+      ]
+    },
+    {
+      "id": "item-peri-peri-pizza",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-italian",
+      "name": "Peri Peri Pizza",
+      "description": "Fiery peri-peri spiced cottage cheese, roasted peppers, pickled jalapeños, and smoky paprika drizzle on a crisp crust.",
+      "priceInr": 460,
+      "imageUrl": "/images/dishes/peri-peri-pizza.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": true,
+      "isBestseller": false,
+      "prepTimeMins": 18,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Medium Peri",
+        "Extra Hot"
+      ],
+      "addons": [
+        {
+          "id": "add-garlic-dip",
+          "name": "Roasted Garlic Aioli",
+          "priceInr": 45
+        }
+      ]
+    },
+    {
+      "id": "item-white-sauce-pasta",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-italian",
+      "name": "White Sauce Pasta",
+      "description": "Silky nutmeg-infused garlic cream béchamel tossed with al dente pasta, sweet corn, broccoli, and parmesan.",
+      "priceInr": 350,
+      "imageUrl": "/images/dishes/white-sauce-pasta.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": true,
+      "prepTimeMins": 16,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Classic Creamy",
+        "Cracked Pepper"
+      ],
+      "addons": [
+        {
+          "id": "add-garlic-toast",
+          "name": "2 Garlic Toast Slices",
+          "priceInr": 70
+        }
+      ]
+    },
+    {
+      "id": "item-red-sauce-pasta",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-italian",
+      "name": "Red Sauce Pasta",
+      "description": "Penne tossed in vibrant slow-simmered Arrabbiata tomato-basil sauce with roasted garlic, olives, and chili flakes.",
+      "priceInr": 340,
+      "imageUrl": "/images/dishes/red-sauce-pasta.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 15,
+      "rating": 4.7,
+      "spiceLevels": [
+        "Mild",
+        "Spicy Arrabbiata"
+      ],
+      "addons": [
+        {
+          "id": "add-parmesan",
+          "name": "Aged Parmesan Shavings",
+          "priceInr": 60
+        }
+      ]
+    },
+    {
+      "id": "item-alfredo-pasta",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-italian",
+      "name": "Alfredo Pasta",
+      "description": "Hand-rolled tagliatelle folded in velvety aged Parmigiano-Reggiano butter emulsion with sautéed mushrooms and herbs.",
+      "priceInr": 370,
+      "imageUrl": "/images/dishes/alfredo-pasta.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": false,
+      "prepTimeMins": 17,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Classic"
+      ],
+      "addons": [
+        {
+          "id": "add-truffle-drizzle",
+          "name": "Truffle Oil Drizzle",
+          "priceInr": 95
+        }
+      ]
+    },
+    {
+      "id": "item-garlic-bread",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-italian",
+      "name": "Garlic Bread",
+      "description": "Oven-toasted artisan baguette slices brushed with roasted garlic herb butter and fresh chopped parsley.",
+      "priceInr": 185,
+      "imageUrl": "/images/dishes/garlic-bread.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 10,
+      "rating": 4.7,
+      "spiceLevels": [
+        "Classic",
+        "Cheesy"
+      ],
+      "addons": [
+        {
+          "id": "add-melted-mozz",
+          "name": "Baked Mozzarella Topping",
+          "priceInr": 60
+        }
+      ]
+    },
+    {
+      "id": "item-veg-burger",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-italian",
+      "name": "Veg Burger",
+      "description": "Crispy herb-vegetable and cheese patty layered with crisp lettuce, tomato, pickled gherkins, and burger sauce on a sesame brioche bun.",
+      "priceInr": 235,
+      "imageUrl": "/images/dishes/veg-burger.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 14,
+      "rating": 4.7,
+      "spiceLevels": [
+        "Classic",
+        "Chipotle"
+      ],
+      "addons": [
+        {
+          "id": "add-cheddar-v",
+          "name": "Double Cheddar Slice",
+          "priceInr": 45
+        }
+      ]
+    },
+    {
+      "id": "item-chicken-burger",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-italian",
+      "name": "Chicken Burger",
+      "description": "Crunchy buttermilk-brined chicken fillet with melted cheddar, crisp iceberg lettuce, and smoky mayo in a toasted sesame bun.",
+      "priceInr": 285,
+      "imageUrl": "/images/dishes/chicken-burger.jpg",
+      "isVeg": false,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": true,
+      "prepTimeMins": 15,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Classic",
+        "Nashville Spicy"
+      ],
+      "addons": [
+        {
+          "id": "add-fries-combo",
+          "name": "Side of Salted Fries",
+          "priceInr": 95
+        }
+      ]
+    },
+    {
+      "id": "item-french-fries",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-italian",
+      "name": "French Fries",
+      "description": "Twice-fried golden skin-on potato fries dusted with sea salt and mild paprika, served piping hot with ketchup.",
+      "priceInr": 165,
+      "imageUrl": "/images/dishes/french-fries.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": true,
+      "prepTimeMins": 10,
+      "rating": 4.7,
+      "spiceLevels": [
+        "Classic Salted",
+        "Peri Peri Dust"
+      ],
+      "addons": [
+        {
+          "id": "add-cheese-sauce",
+          "name": "Warm Cheddar Dip",
+          "priceInr": 55
+        }
+      ]
+    },
+    {
+      "id": "item-hakka-noodles",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-chinese",
+      "name": "Hakka Noodles",
+      "description": "High-flame wok-tossed noodles with julienned cabbage, carrots, bell peppers, burnt garlic, and dark soy.",
+      "priceInr": 280,
+      "imageUrl": "/images/dishes/hakka-noodles.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": true,
+      "prepTimeMins": 14,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Classic",
+        "Extra Garlic"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-schezwan-noodles",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-chinese",
+      "name": "Schezwan Noodles",
+      "description": "Fiery wok-tossed noodles coated in house-made red chili Schezwan paste, roasted sesame, and crunchy vegetables.",
+      "priceInr": 295,
+      "imageUrl": "/images/dishes/schezwan-noodles.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": false,
+      "prepTimeMins": 15,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Medium",
+        "Sichuan Fiery"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-spring-rolls",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-chinese",
+      "name": "Spring Rolls",
+      "description": "Crisp golden pastry rolls packed with seasoned glass noodles, shredded cabbage, and bell peppers with sweet chili dip.",
+      "priceInr": 230,
+      "imageUrl": "/images/dishes/spring-rolls.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 13,
+      "rating": 4.7,
+      "spiceLevels": [
+        "Classic"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-chilli-paneer",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-chinese",
+      "name": "Chilli Paneer",
+      "description": "Wok-tossed golden cottage cheese cubes glazed in savory soy, green chilies, garlic, and crisp capsicum.",
+      "priceInr": 320,
+      "imageUrl": "/images/dishes/chilli-paneer.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": true,
+      "prepTimeMins": 15,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Dry Starter",
+        "Semi-Gravy"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-manchow-soup",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-chinese",
+      "name": "Manchow Soup",
+      "description": "Hot and savory soy-garlic vegetable broth simmered with ginger and mushrooms, crowned with crispy fried noodles.",
+      "priceInr": 185,
+      "imageUrl": "/images/dishes/manchow-soup.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 10,
+      "rating": 4.7,
+      "spiceLevels": [
+        "Classic Pepper",
+        "Spicy"
+      ],
+      "addons": [
+        {
+          "id": "add-crispy-noodles",
+          "name": "Extra Crispy Noodles",
+          "priceInr": 30
+        }
+      ]
+    },
+    {
+      "id": "item-chocolate-brownie",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-desserts",
+      "name": "Chocolate Brownie",
+      "description": "Dense, fudgy dark Belgian chocolate brownie baked to a crisp crackled top with roasted walnut notes.",
+      "priceInr": 220,
+      "imageUrl": "/images/dishes/chocolate-brownie.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": true,
+      "prepTimeMins": 8,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Warm"
+      ],
+      "addons": [
+        {
+          "id": "add-vanilla-scoop",
+          "name": "Vanilla Bean Ice Cream Scoop",
+          "priceInr": 75
+        }
+      ]
+    },
+    {
+      "id": "item-chocolate-lava-cake",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-desserts",
+      "name": "Chocolate Lava Cake",
+      "description": "Warm dark cocoa sponge revealing a molten bittersweet chocolate ganache center, dusted with powdered sugar.",
+      "priceInr": 265,
+      "imageUrl": "/images/dishes/chocolate-lava-cake.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": true,
+      "prepTimeMins": 12,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Freshly Baked"
+      ],
+      "addons": [
+        {
+          "id": "add-vanilla-lava",
+          "name": "Vanilla Gelato Pairing",
+          "priceInr": 80
+        }
+      ]
+    },
+    {
+      "id": "item-cheesecake",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-desserts",
+      "name": "Cheesecake",
+      "description": "Light, cloud-soft baked cream cheese cake with golden caramelized top and delicate vanilla aroma.",
+      "priceInr": 290,
+      "imageUrl": "/images/dishes/cheesecake.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": true,
+      "isBestseller": false,
+      "prepTimeMins": 6,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Chilled"
+      ],
+      "addons": [
+        {
+          "id": "add-berry-compote",
+          "name": "Warm Berry Compote",
+          "priceInr": 55
+        }
+      ]
+    },
+    {
+      "id": "item-gulab-jamun",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-desserts",
+      "name": "Gulab Jamun",
+      "description": "Two warm golden khoya dumplings steeped in rose-cardamom saffron sugar syrup.",
+      "priceInr": 155,
+      "imageUrl": "/images/dishes/gulab-jamun.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": true,
+      "prepTimeMins": 6,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Warm Syrup"
+      ],
+      "addons": [
+        {
+          "id": "add-rabri",
+          "name": "Thick Malai Rabri",
+          "priceInr": 65
+        }
+      ]
+    },
+    {
+      "id": "item-rasmalai",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-desserts",
+      "name": "Rasmalai",
+      "description": "Delicate poached paneer discs chilled in saffron-cardamom milk garnished with slivered almonds and pistachios.",
+      "priceInr": 185,
+      "imageUrl": "/images/dishes/rasmalai.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": false,
+      "prepTimeMins": 5,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Chilled"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-ice-cream-sundae",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-desserts",
+      "name": "Ice Cream Sundae",
+      "description": "Creamy vanilla bean scoops served in a crisp waffle basket with strawberry compote, whipped cream, and maraschino cherry.",
+      "priceInr": 235,
+      "imageUrl": "/images/dishes/ice-cream-sundae.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 6,
+      "rating": 4.7,
+      "spiceLevels": [
+        "Chilled"
+      ],
+      "addons": [
+        {
+          "id": "add-choco-fudge",
+          "name": "Hot Chocolate Fudge Drizzle",
+          "priceInr": 50
+        }
+      ]
+    },
+    {
+      "id": "item-tiramisu",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-desserts",
+      "name": "Tiramisu",
+      "description": "Espresso-soaked savoiardi layered with whipped mascarpone mousse and finished with Dutch cocoa dusting.",
+      "priceInr": 320,
+      "imageUrl": "/images/dishes/tiramisu.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": true,
+      "prepTimeMins": 6,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Classic"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-red-velvet-cake",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-desserts",
+      "name": "Red Velvet Cake",
+      "description": "Velvety cocoa-crimson sponge layered with whipped cream cheese frosting, berry reduction, and dark chocolate curls.",
+      "priceInr": 280,
+      "imageUrl": "/images/dishes/red-velvet-cake.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": true,
+      "isBestseller": false,
+      "prepTimeMins": 6,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Chilled"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-fresh-lime-soda",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-beverages",
+      "name": "Fresh Lime Soda",
+      "description": "Chilled sparkling soda shaken with freshly squeezed Gondhoraj lime juice, mint sprigs, and black salt.",
+      "priceInr": 120,
+      "imageUrl": "/images/dishes/fresh-lime-soda.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": true,
+      "prepTimeMins": 4,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Sweet & Salted",
+        "Salted Masala",
+        "Sweet"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-mango-milkshake",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-beverages",
+      "name": "Mango Milkshake",
+      "description": "Thick chilled Alphonso mango puree blended with creamy milk and a hint of cardamom.",
+      "priceInr": 185,
+      "imageUrl": "/images/dishes/mango-milkshake.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 5,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Chilled"
+      ],
+      "addons": [
+        {
+          "id": "add-mango-scoop",
+          "name": "Top with Mango Ice Cream",
+          "priceInr": 55
+        }
+      ]
+    },
+    {
+      "id": "item-chocolate-milkshake",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-beverages",
+      "name": "Chocolate Milkshake",
+      "description": "Rich Belgian chocolate fudge spun thick with chilled whole milk and cocoa cream.",
+      "priceInr": 195,
+      "imageUrl": "/images/dishes/chocolate-milkshake.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": true,
+      "prepTimeMins": 5,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Chilled"
+      ],
+      "addons": [
+        {
+          "id": "add-whipped-choco",
+          "name": "Whipped Cream Crown",
+          "priceInr": 35
+        }
+      ]
+    },
+    {
+      "id": "item-cold-coffee",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-beverages",
+      "name": "Cold Coffee",
+      "description": "Double-shot Chikmagalur arabica espresso whisked over ice with chilled milk, brown sugar, and crema.",
+      "priceInr": 190,
+      "imageUrl": "/images/dishes/cold-coffee.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": true,
+      "prepTimeMins": 5,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Classic",
+        "Strong Espresso"
+      ],
+      "addons": [
+        {
+          "id": "add-vanilla-coffee",
+          "name": "Vanilla Ice Cream Float",
+          "priceInr": 55
+        }
+      ]
+    },
+    {
+      "id": "item-oreo-shake",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-beverages",
+      "name": "Oreo Shake",
+      "description": "Creamy vanilla ice cream blended with crushed dark chocolate Oreo cookies and topped with cookie crumble.",
+      "priceInr": 210,
+      "imageUrl": "/images/dishes/oreo-shake.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 5,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Thick Shake"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-fresh-orange-juice",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-beverages",
+      "name": "Fresh Orange Juice",
+      "description": "100% cold-pressed Nagpur Valencia oranges poured over ice with zero added sugar.",
+      "priceInr": 165,
+      "imageUrl": "/images/dishes/fresh-orange-juice.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": false,
+      "isBestseller": false,
+      "prepTimeMins": 5,
+      "rating": 4.7,
+      "spiceLevels": [
+        "No Ice",
+        "Chilled"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-strawberry-smoothie",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-beverages",
+      "name": "Strawberry Smoothie",
+      "description": "Fresh Mahabaleshwar strawberries blended with chilled Greek yogurt, honey, and whipped cream.",
+      "priceInr": 205,
+      "imageUrl": "/images/dishes/strawberry-smoothie.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": false,
+      "isChefRecommended": true,
+      "isBestseller": false,
+      "prepTimeMins": 5,
+      "rating": 4.8,
+      "spiceLevels": [
+        "Chilled"
+      ],
+      "addons": []
+    },
+    {
+      "id": "item-mojito",
+      "restaurantId": "rest-cinnamon-table-01",
+      "categoryId": "cat-beverages",
+      "name": "Mojito",
+      "description": "Alcohol-free virgin cooler muddled with garden mint leaves, fresh lime wedges, cane sugar, and club soda.",
+      "priceInr": 175,
+      "imageUrl": "/images/dishes/mojito.jpg",
+      "isVeg": true,
+      "isAvailable": true,
+      "isPopular": true,
+      "isChefRecommended": true,
+      "isBestseller": true,
+      "prepTimeMins": 4,
+      "rating": 4.9,
+      "spiceLevels": [
+        "Classic Mint Lime",
+        "Green Apple Twist"
+      ],
+      "addons": []
+    }
+  ],
+  "carts": [
+    {
+      "id": "cart-t02",
+      "sessionId": "sess-demo-t02",
+      "couponCode": null,
+      "updatedAt": "2026-11-30T12:27:28.706Z"
+    },
+    {
+      "id": "cart-t04",
+      "sessionId": "sess-demo-t04",
+      "couponCode": null,
+      "updatedAt": "2026-11-30T11:45:28.706Z"
+    },
+    {
+      "id": "cart-61b89262",
+      "sessionId": "sess-bcd8fa1f",
+      "couponCode": null,
+      "updatedAt": "2026-11-30T13:00:06.580Z"
+    }
+  ],
+  "cart_items": [],
+  "orders": [
+    {
+      "id": "ord-2112073f",
+      "orderNumber": "DE-2026-3723",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-08",
+      "sessionId": "sess-bcd8fa1f",
+      "customerProfileId": null,
+      "customerName": "E2E Tester 2",
+      "status": "Delivered",
+      "subtotalInr": 590,
+      "taxInr": 29.5,
+      "serviceChargeInr": 29.5,
+      "discountInr": 0,
+      "totalInr": 649,
+      "couponCode": null,
+      "estimatedPrepMins": 16,
+      "createdAt": "2026-11-30T13:00:06.580Z",
+      "updatedAt": "2026-11-30T13:00:17.540Z"
+    },
+    {
+      "id": "ord-live-01",
+      "orderNumber": "DE-2026-8412",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-02",
+      "sessionId": "sess-demo-t02",
+      "customerProfileId": "prof-cust-02",
+      "customerName": "Rohan Kulkarni",
+      "status": "Preparing",
+      "subtotalInr": 1040,
+      "taxInr": 52,
+      "serviceChargeInr": 52,
+      "discountInr": 0,
+      "totalInr": 1144,
+      "couponCode": null,
+      "estimatedPrepMins": 18,
+      "createdAt": "2026-11-30T12:36:28.706Z",
+      "updatedAt": "2026-11-30T12:45:28.706Z"
+    },
+    {
+      "id": "ord-live-02",
+      "orderNumber": "DE-2026-8413",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-04",
+      "sessionId": "sess-demo-t04",
+      "customerProfileId": null,
+      "customerName": "Kabir Mehta",
+      "status": "Order Placed",
+      "subtotalInr": 740,
+      "taxInr": 33.3,
+      "serviceChargeInr": 33.3,
+      "discountInr": 74,
+      "totalInr": 732.6,
+      "couponCode": "EASE10",
+      "estimatedPrepMins": 20,
+      "createdAt": "2026-11-30T12:52:40.706Z",
+      "updatedAt": "2026-11-30T12:52:40.706Z"
+    },
+    {
+      "id": "ord-hist-01",
+      "orderNumber": "DE-2026-8390",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-08",
+      "sessionId": "sess-past-01",
+      "customerProfileId": "prof-cust-01",
+      "customerName": "Ananya Sharma",
+      "status": "Delivered",
+      "subtotalInr": 1130,
+      "taxInr": 49,
+      "serviceChargeInr": 49,
+      "discountInr": 150,
+      "totalInr": 1078,
+      "couponCode": "WELCOME150",
+      "estimatedPrepMins": 20,
+      "createdAt": "2026-11-29T10:57:28.706Z",
+      "updatedAt": "2026-11-29T11:33:28.706Z"
+    },
+    {
+      "id": "ord-hist-02",
+      "orderNumber": "DE-2026-8355",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-03",
+      "sessionId": "sess-past-02",
+      "customerProfileId": "prof-cust-01",
+      "customerName": "Ananya Sharma",
+      "status": "Delivered",
+      "subtotalInr": 880,
+      "taxInr": 44,
+      "serviceChargeInr": 44,
+      "discountInr": 0,
+      "totalInr": 968,
+      "couponCode": null,
+      "estimatedPrepMins": 18,
+      "createdAt": "2026-11-27T08:57:28.706Z",
+      "updatedAt": "2026-11-27T09:27:28.706Z"
+    },
+    {
+      "id": "ord-hist-03",
+      "orderNumber": "DE-2026-8310",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-05",
+      "sessionId": "sess-past-02",
+      "customerProfileId": "prof-cust-02",
+      "customerName": "Rohan Kulkarni",
+      "status": "Delivered",
+      "subtotalInr": 1350,
+      "taxInr": 60.75,
+      "serviceChargeInr": 60.75,
+      "discountInr": 135,
+      "totalInr": 1336.5,
+      "couponCode": "EASE10",
+      "estimatedPrepMins": 22,
+      "createdAt": "2026-11-25T09:57:28.706Z",
+      "updatedAt": "2026-11-25T10:39:28.706Z"
+    },
+    {
+      "id": "ord-hist-04",
+      "orderNumber": "DE-2026-8284",
+      "restaurantId": "rest-cinnamon-table-01",
+      "tableId": "tbl-01",
+      "sessionId": "sess-past-01",
+      "customerProfileId": null,
+      "customerName": "Siddharth Rao",
+      "status": "Cancelled",
+      "subtotalInr": 340,
+      "taxInr": 17,
+      "serviceChargeInr": 17,
+      "discountInr": 0,
+      "totalInr": 374,
+      "couponCode": null,
+      "estimatedPrepMins": 15,
+      "cancellationReason": "Guest requested table change before kitchen confirmation",
+      "createdAt": "2026-11-24T07:57:28.706Z",
+      "updatedAt": "2026-11-24T08:03:28.706Z"
+    }
+  ],
+  "order_items": [
+    {
+      "id": "oi-01",
+      "orderId": "ord-live-01",
+      "menuItemId": "item-paneer-tikka",
+      "itemName": "Paneer Tikka",
+      "addedByName": "Rohan Kulkarni",
+      "quantity": 2,
+      "unitPriceInr": 340,
+      "lineTotalInr": 680,
+      "selectedSpice": "Medium",
+      "selectedAddons": [],
+      "specialInstructions": "Extra charred edges"
+    },
+    {
+      "id": "oi-02",
+      "orderId": "ord-live-01",
+      "menuItemId": "item-margherita-pizza",
+      "itemName": "Margherita Pizza",
+      "addedByName": "Rohan Kulkarni",
+      "quantity": 1,
+      "unitPriceInr": 360,
+      "lineTotalInr": 360,
+      "selectedSpice": "Classic",
+      "selectedAddons": [],
+      "specialInstructions": ""
+    },
+    {
+      "id": "oi-03",
+      "orderId": "ord-live-02",
+      "menuItemId": "item-butter-chicken",
+      "itemName": "Butter Chicken",
+      "addedByName": "Kabir Mehta",
+      "quantity": 1,
+      "unitPriceInr": 420,
+      "lineTotalInr": 420,
+      "selectedSpice": "Classic",
+      "selectedAddons": [],
+      "specialInstructions": "Less cream"
+    },
+    {
+      "id": "oi-04",
+      "orderId": "ord-live-02",
+      "menuItemId": "item-veg-biryani",
+      "itemName": "Veg Biryani",
+      "addedByName": "Divya Menon",
+      "quantity": 1,
+      "unitPriceInr": 320,
+      "lineTotalInr": 320,
+      "selectedSpice": "Medium",
+      "selectedAddons": [],
+      "specialInstructions": ""
+    },
+    {
+      "id": "oi-05",
+      "orderId": "ord-hist-01",
+      "menuItemId": "item-alfredo-pasta",
+      "itemName": "Alfredo Pasta",
+      "addedByName": "Ananya Sharma",
+      "quantity": 1,
+      "unitPriceInr": 370,
+      "lineTotalInr": 370,
+      "selectedSpice": "Classic",
+      "selectedAddons": [],
+      "specialInstructions": ""
+    },
+    {
+      "id": "oi-06",
+      "orderId": "ord-hist-01",
+      "menuItemId": "item-butter-chicken",
+      "itemName": "Butter Chicken",
+      "addedByName": "Devika Joshi",
+      "quantity": 1,
+      "unitPriceInr": 420,
+      "lineTotalInr": 420,
+      "selectedSpice": "Medium",
+      "selectedAddons": [],
+      "specialInstructions": ""
+    },
+    {
+      "id": "oi-07",
+      "orderId": "ord-hist-01",
+      "menuItemId": "item-paneer-tikka",
+      "itemName": "Paneer Tikka",
+      "addedByName": "Ananya Sharma",
+      "quantity": 1,
+      "unitPriceInr": 340,
+      "lineTotalInr": 340,
+      "selectedSpice": "Smoky",
+      "selectedAddons": [],
+      "specialInstructions": ""
+    },
+    {
+      "id": "oi-08",
+      "orderId": "ord-hist-02",
+      "menuItemId": "item-hakka-noodles",
+      "itemName": "Hakka Noodles",
+      "addedByName": "Ananya Sharma",
+      "quantity": 2,
+      "unitPriceInr": 280,
+      "lineTotalInr": 560,
+      "selectedSpice": "Classic",
+      "selectedAddons": [],
+      "specialInstructions": ""
+    },
+    {
+      "id": "oi-09",
+      "orderId": "ord-hist-02",
+      "menuItemId": "item-tiramisu",
+      "itemName": "Tiramisu",
+      "addedByName": "Ananya Sharma",
+      "quantity": 1,
+      "unitPriceInr": 320,
+      "lineTotalInr": 320,
+      "selectedSpice": "Classic",
+      "selectedAddons": [],
+      "specialInstructions": ""
+    },
+    {
+      "id": "oi-10",
+      "orderId": "ord-hist-03",
+      "menuItemId": "item-dal-makhani",
+      "itemName": "Dal Makhani",
+      "addedByName": "Rohan Kulkarni",
+      "quantity": 2,
+      "unitPriceInr": 330,
+      "lineTotalInr": 660,
+      "selectedSpice": "Classic",
+      "selectedAddons": [],
+      "specialInstructions": ""
+    },
+    {
+      "id": "oi-11",
+      "orderId": "ord-hist-03",
+      "menuItemId": "item-white-sauce-pasta",
+      "itemName": "White Sauce Pasta",
+      "addedByName": "Rohan Kulkarni",
+      "quantity": 1,
+      "unitPriceInr": 350,
+      "lineTotalInr": 350,
+      "selectedSpice": "Classic Creamy",
+      "selectedAddons": [],
+      "specialInstructions": ""
+    },
+    {
+      "id": "oi-12",
+      "orderId": "ord-hist-03",
+      "menuItemId": "item-paneer-tikka",
+      "itemName": "Paneer Tikka",
+      "addedByName": "Rohan Kulkarni",
+      "quantity": 1,
+      "unitPriceInr": 340,
+      "lineTotalInr": 340,
+      "selectedSpice": "Mild",
+      "selectedAddons": [],
+      "specialInstructions": ""
+    },
+    {
+      "id": "oi-13",
+      "orderId": "ord-hist-04",
+      "menuItemId": "item-paneer-tikka",
+      "itemName": "Paneer Tikka",
+      "addedByName": "Siddharth Rao",
+      "quantity": 1,
+      "unitPriceInr": 340,
+      "lineTotalInr": 340,
+      "selectedSpice": "Medium",
+      "selectedAddons": [],
+      "specialInstructions": ""
+    },
+    {
+      "id": "oi-e8ac4fef",
+      "orderId": "ord-2112073f",
+      "menuItemId": "item-masala-dosa",
+      "itemName": "Masala Dosa",
+      "addedByName": "E2E Tester",
+      "quantity": 1,
+      "unitPriceInr": 210,
+      "lineTotalInr": 210,
+      "selectedSpice": null,
+      "selectedAddons": [],
+      "specialInstructions": ""
+    },
+    {
+      "id": "oi-303bb3a0",
+      "orderId": "ord-2112073f",
+      "menuItemId": "item-cold-coffee",
+      "itemName": "Cold Coffee",
+      "addedByName": "E2E Tester",
+      "quantity": 2,
+      "unitPriceInr": 190,
+      "lineTotalInr": 380,
+      "selectedSpice": null,
+      "selectedAddons": [],
+      "specialInstructions": ""
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-01",
+      "orderId": "ord-live-01",
+      "method": "UPI",
+      "provider": "demo",
+      "gatewayOrderId": "demo_ord_8412",
+      "gatewayPaymentId": "demo_pay_8412",
+      "amountInr": 1144,
+      "status": "paid",
+      "upiVpa": "rohan@okicici",
+      "verifiedAt": "2026-11-30T12:36:28.706Z",
+      "createdAt": "2026-11-30T12:36:28.706Z"
+    },
+    {
+      "id": "pay-02",
+      "orderId": "ord-live-02",
+      "method": "Credit Card",
+      "provider": "demo",
+      "gatewayOrderId": "demo_ord_8413",
+      "gatewayPaymentId": "demo_pay_8413",
+      "amountInr": 732.6,
+      "status": "paid",
+      "cardLast4": "4829",
+      "verifiedAt": "2026-11-30T12:52:40.706Z",
+      "createdAt": "2026-11-30T12:52:40.706Z"
+    },
+    {
+      "id": "pay-03",
+      "orderId": "ord-hist-01",
+      "method": "UPI",
+      "provider": "demo",
+      "gatewayOrderId": "demo_ord_8390",
+      "gatewayPaymentId": "demo_pay_8390",
+      "amountInr": 1078,
+      "status": "paid",
+      "upiVpa": "ananya@okhdfcbank",
+      "verifiedAt": "2026-11-29T10:57:28.706Z",
+      "createdAt": "2026-11-29T10:57:28.706Z"
+    },
+    {
+      "id": "pay-04",
+      "orderId": "ord-hist-02",
+      "method": "Debit Card",
+      "provider": "demo",
+      "gatewayOrderId": "demo_ord_8355",
+      "gatewayPaymentId": "demo_pay_8355",
+      "amountInr": 968,
+      "status": "paid",
+      "cardLast4": "9104",
+      "verifiedAt": "2026-11-27T08:57:28.706Z",
+      "createdAt": "2026-11-27T08:57:28.706Z"
+    },
+    {
+      "id": "pay-05",
+      "orderId": "ord-hist-03",
+      "method": "UPI",
+      "provider": "demo",
+      "gatewayOrderId": "demo_ord_8310",
+      "gatewayPaymentId": "demo_pay_8310",
+      "amountInr": 1336.5,
+      "status": "paid",
+      "upiVpa": "rohan@okicici",
+      "verifiedAt": "2026-11-25T09:57:28.706Z",
+      "createdAt": "2026-11-25T09:57:28.706Z"
+    },
+    {
+      "id": "pay-06",
+      "orderId": "ord-hist-04",
+      "method": "UPI",
+      "provider": "demo",
+      "gatewayOrderId": "demo_ord_8284",
+      "gatewayPaymentId": "demo_pay_8284",
+      "amountInr": 374,
+      "status": "refunded",
+      "upiVpa": "siddharth@ybl",
+      "verifiedAt": "2026-11-24T07:57:28.706Z",
+      "createdAt": "2026-11-24T07:57:28.706Z"
+    },
+    {
+      "id": "pay-070617eb",
+      "orderId": "ord-2112073f",
+      "method": "UPI",
+      "provider": "demo",
+      "gatewayOrderId": "demo_ord_1c03f5a8913e",
+      "gatewayPaymentId": "demo_pay_a0e45fc141",
+      "amountInr": 649,
+      "status": "paid",
+      "upiVpa": "tester@okaxis",
+      "verifiedAt": "2026-11-30T13:00:06.580Z",
+      "createdAt": "2026-11-30T13:00:06.580Z"
+    }
+  ],
+  "order_status_history": [
+    {
+      "id": "osh-01",
+      "orderId": "ord-live-01",
+      "status": "Order Placed",
+      "note": "Order placed from Table 02",
+      "updatedByName": "Rohan Kulkarni",
+      "createdAt": "2026-11-30T12:36:28.706Z"
+    },
+    {
+      "id": "osh-02",
+      "orderId": "ord-live-01",
+      "status": "Received by Waiter",
+      "note": "Reviewed by Arjun Verma",
+      "updatedByName": "Arjun Verma",
+      "createdAt": "2026-11-30T12:37:40.706Z"
+    },
+    {
+      "id": "osh-03",
+      "orderId": "ord-live-01",
+      "status": "Sent to Kitchen",
+      "note": "Forwarded to kitchen pass",
+      "updatedByName": "Arjun Verma",
+      "createdAt": "2026-11-30T12:39:28.706Z"
+    },
+    {
+      "id": "osh-04",
+      "orderId": "ord-live-01",
+      "status": "Preparing",
+      "note": "Tandoor & stone oven firing",
+      "updatedByName": "Chef Vikram Nair",
+      "createdAt": "2026-11-30T12:45:28.706Z"
+    },
+    {
+      "id": "osh-05",
+      "orderId": "ord-live-02",
+      "status": "Order Placed",
+      "note": "New order placed from Table 04",
+      "updatedByName": "Kabir Mehta",
+      "createdAt": "2026-11-30T12:52:40.706Z"
+    },
+    {
+      "id": "osh-06",
+      "orderId": "ord-hist-01",
+      "status": "Order Placed",
+      "note": "Order placed from Table 08",
+      "updatedByName": "Ananya Sharma",
+      "createdAt": "2026-11-29T10:57:28.706Z"
+    },
+    {
+      "id": "osh-07",
+      "orderId": "ord-hist-01",
+      "status": "Delivered",
+      "note": "Served at Table 08",
+      "updatedByName": "Arjun Verma",
+      "createdAt": "2026-11-29T11:33:28.706Z"
+    },
+    {
+      "id": "osh-717cf6a8",
+      "orderId": "ord-2112073f",
+      "status": "Order Placed",
+      "note": "Order submitted from Table 08",
+      "updatedByName": "E2E Tester 2",
+      "createdAt": "2026-11-30T13:00:06.580Z"
+    },
+    {
+      "id": "osh-f1e35640",
+      "orderId": "ord-2112073f",
+      "status": "Received by Waiter",
+      "note": "Updated to Received by Waiter by Arjun Verma",
+      "updatedByName": "Arjun Verma",
+      "createdAt": "2026-11-30T13:00:17.496Z"
+    },
+    {
+      "id": "osh-e2982806",
+      "orderId": "ord-2112073f",
+      "status": "Sent to Kitchen",
+      "note": "Updated to Sent to Kitchen by Arjun Verma",
+      "updatedByName": "Arjun Verma",
+      "createdAt": "2026-11-30T13:00:17.513Z"
+    },
+    {
+      "id": "osh-f2cf63c7",
+      "orderId": "ord-2112073f",
+      "status": "Preparing",
+      "note": "Kitchen preparation started",
+      "updatedByName": "Chef Vikram Nair",
+      "createdAt": "2026-11-30T13:00:17.519Z"
+    },
+    {
+      "id": "osh-638fe0cd",
+      "orderId": "ord-2112073f",
+      "status": "Ready",
+      "note": "Plated and ready at kitchen pass",
+      "updatedByName": "Chef Vikram Nair",
+      "createdAt": "2026-11-30T13:00:17.525Z"
+    },
+    {
+      "id": "osh-a79b1a4e",
+      "orderId": "ord-2112073f",
+      "status": "Out for Delivery",
+      "note": "Updated to Out for Delivery by Arjun Verma",
+      "updatedByName": "Arjun Verma",
+      "createdAt": "2026-11-30T13:00:17.533Z"
+    },
+    {
+      "id": "osh-47d0abf8",
+      "orderId": "ord-2112073f",
+      "status": "Delivered",
+      "note": "Updated to Delivered by Arjun Verma",
+      "updatedByName": "Arjun Verma",
+      "createdAt": "2026-11-30T13:00:17.540Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-ce0a16b0",
+      "createdAt": "2026-11-30T13:00:17.541Z",
+      "isRead": false,
+      "restaurantId": "rest-cinnamon-table-01",
+      "targetRole": "customer",
+      "targetSessionId": "sess-bcd8fa1f",
+      "title": "Order Delivered · DE-2026-3723",
+      "message": "Your order has been served to Table 08. Enjoy your meal!",
+      "type": "success",
+      "relatedOrderId": "ord-2112073f"
+    },
+    {
+      "id": "notif-f5526a6a",
+      "createdAt": "2026-11-30T13:00:17.535Z",
+      "isRead": false,
+      "restaurantId": "rest-cinnamon-table-01",
+      "targetRole": "customer",
+      "targetSessionId": "sess-bcd8fa1f",
+      "title": "Food On The Way · DE-2026-3723",
+      "message": "Arjun Verma is bringing your dishes to Table 08.",
+      "type": "success",
+      "relatedOrderId": "ord-2112073f"
+    },
+    {
+      "id": "notif-70b41392",
+      "createdAt": "2026-11-30T13:00:17.527Z",
+      "isRead": false,
+      "restaurantId": "rest-cinnamon-table-01",
+      "targetRole": "waiter",
+      "title": "Food Ready · Table 08",
+      "message": "DE-2026-3723 is plated and ready at the kitchen pass for Table 08!",
+      "type": "success",
+      "relatedOrderId": "ord-2112073f"
+    },
+    {
+      "id": "notif-e4e2b3ab",
+      "createdAt": "2026-11-30T13:00:17.515Z",
+      "isRead": false,
+      "restaurantId": "rest-cinnamon-table-01",
+      "targetRole": "chef",
+      "title": "Kitchen Ticket · Table 08",
+      "message": "DE-2026-3723 sent to kitchen by Arjun Verma.",
+      "type": "info",
+      "relatedOrderId": "ord-2112073f"
+    },
+    {
+      "id": "notif-31f6b428",
+      "createdAt": "2026-11-30T13:00:06.586Z",
+      "isRead": false,
+      "restaurantId": "rest-cinnamon-table-01",
+      "targetRole": "waiter",
+      "title": "New Order · Table 08",
+      "message": "DE-2026-3723 placed by E2E Tester 2 (₹649).",
+      "type": "info",
+      "relatedOrderId": "ord-2112073f"
+    },
+    {
+      "id": "notif-538deaff",
+      "createdAt": "2026-11-30T12:59:55.583Z",
+      "isRead": false,
+      "restaurantId": "rest-cinnamon-table-01",
+      "targetRole": "customer",
+      "targetSessionId": "sess-bcd8fa1f",
+      "title": "Waiter Accepted Your Request",
+      "message": "Arjun Verma accepted your request for Table 08. Enter your 6-digit OTP to unlock the menu.",
+      "type": "success"
+    },
+    {
+      "id": "notif-ab0d3e58",
+      "createdAt": "2026-11-30T12:59:55.471Z",
+      "isRead": false,
+      "restaurantId": "rest-cinnamon-table-01",
+      "targetRole": "waiter",
+      "title": "Waiter Request · Table 08",
+      "message": "E2E Tester requested menu access (9876543210).",
+      "type": "info"
+    },
+    {
+      "id": "notif-01",
+      "restaurantId": "rest-cinnamon-table-01",
+      "targetRole": "waiter",
+      "title": "New Order · Table 04",
+      "message": "Order DE-2026-8413 placed by Kabir Mehta. Review and forward to kitchen.",
+      "type": "info",
+      "isRead": false,
+      "relatedOrderId": "ord-live-02",
+      "createdAt": "2026-11-30T12:52:40.706Z"
+    }
+  ],
+  "security_logs": [
+    {
+      "id": "sec-0cdaf738",
+      "createdAt": "2026-11-30T13:00:17.607Z",
+      "restaurantId": "rest-cinnamon-table-01",
+      "eventType": "UNAUTHORIZED_ROLE_ACCESS",
+      "severity": "warning",
+      "ipAddress": "127.0.0.1",
+      "tokenPreview": "ananya@dineease.demo",
+      "tableNumber": "-",
+      "details": "Blocked customer account from accessing GET /api/admin/overview"
+    },
+    {
+      "id": "sec-70d07977",
+      "createdAt": "2026-11-30T13:00:06.487Z",
+      "restaurantId": "rest-cinnamon-table-01",
+      "eventType": "QR_VERIFIED",
+      "severity": "info",
+      "ipAddress": "127.0.0.1",
+      "tokenPreview": "DE-T08-9F4A2C7",
+      "tableNumber": "T08",
+      "details": "E2E Tester 2 verified Table 08 via cryptographic QR token"
+    },
+    {
+      "id": "sec-c3ca81d6",
+      "createdAt": "2026-11-30T12:59:55.638Z",
+      "restaurantId": "rest-cinnamon-table-01",
+      "eventType": "OTP_VERIFIED",
+      "severity": "info",
+      "ipAddress": "127.0.0.1",
+      "tokenPreview": "sess-bcd8fa1f",
+      "tableNumber": "T08",
+      "details": "Table OTP verified successfully for Table 08"
+    },
+    {
+      "id": "sec-be1fd3ce",
+      "createdAt": "2026-11-30T12:59:55.581Z",
+      "restaurantId": "rest-cinnamon-table-01",
+      "eventType": "WAITER_OTP_ISSUED",
+      "severity": "info",
+      "ipAddress": "127.0.0.1",
+      "tokenPreview": "sess-bcd8fa1f",
+      "tableNumber": "T08",
+      "details": "Waiter Arjun Verma accepted Table 08 request and generated 6-digit OTP"
+    },
+    {
+      "id": "sec-0933a65e",
+      "createdAt": "2026-11-30T12:59:55.446Z",
+      "restaurantId": "rest-cinnamon-table-01",
+      "eventType": "QR_VERIFIED",
+      "severity": "info",
+      "ipAddress": "127.0.0.1",
+      "tokenPreview": "DE-T08-9F4A2C7",
+      "tableNumber": "T08",
+      "details": "E2E Tester verified Table 08 via cryptographic QR token"
+    },
+    {
+      "id": "sec-09807e00",
+      "createdAt": "2026-11-30T12:59:31.682Z",
+      "restaurantId": "rest-cinnamon-table-01",
+      "eventType": "QR_VERIFIED",
+      "severity": "info",
+      "ipAddress": "127.0.0.1",
+      "tokenPreview": "DE-T08-9F4A2C7",
+      "tableNumber": "T08",
+      "details": "E2E Tester verified Table 08 via cryptographic QR token"
+    },
+    {
+      "id": "sec-731d2b08",
+      "createdAt": "2026-11-30T12:57:59.164Z",
+      "restaurantId": "rest-cinnamon-table-01",
+      "eventType": "QR_VERIFIED",
+      "severity": "info",
+      "ipAddress": "127.0.0.1",
+      "tokenPreview": "DE-T08-9F4A2C7",
+      "tableNumber": "T08",
+      "details": "Test Guest verified Table 08 via cryptographic QR token"
+    },
+    {
+      "id": "sec-01",
+      "restaurantId": "rest-cinnamon-table-01",
+      "eventType": "QR_VERIFIED",
+      "severity": "info",
+      "ipAddress": "10.24.18.9",
+      "tokenPreview": "DE-T02-****",
+      "tableNumber": "T02",
+      "details": "Table 02 QR token verified and session opened",
+      "createdAt": "2026-11-30T12:27:28.706Z"
+    },
+    {
+      "id": "sec-02",
+      "restaurantId": "rest-cinnamon-table-01",
+      "eventType": "QR_EXPIRED_BLOCKED",
+      "severity": "warning",
+      "ipAddress": "10.24.19.44",
+      "tokenPreview": "DE-T01-EXPI****",
+      "tableNumber": "T01",
+      "details": "Rejected expired QR token scan attempt during shift audit",
+      "createdAt": "2026-11-30T10:27:28.706Z"
+    }
+  ],
+  "contact_submissions": []
+}

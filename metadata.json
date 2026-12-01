@@ -1,0 +1,6 @@
+{
+  "name": "DineEase",
+  "description": "Good food. A little more ease. Smart QR restaurant ordering, shared table dining, real-time kitchen tracking, and restaurant operations platform.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
